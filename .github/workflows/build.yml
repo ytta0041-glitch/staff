@@ -11,11 +11,10 @@ jobs:
           java-version: '25'
       - run: |
           rm -rf src pom.xml
-          unzip -o CelestiaStaff.zip pom.xml 'src/*'
+          unzip -o CelestiaAC.zip pom.xml 'src/*'
           mvn -B package
           unzip -l target/*.jar | grep plugin.yml
-          unzip -l target/*.jar | grep StaffPlugin.class
       - uses: actions/upload-artifact@v4
         with:
-          name: CelestiaStaff
+          name: CelestiaAC
           path: target/*.jar
