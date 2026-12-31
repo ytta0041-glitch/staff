@@ -1,0 +1,44 @@
+name: CelestiaStaff
+version: 1.0.0
+main: id.celestiamc.staff.StaffPlugin
+api-version: '26.3'
+commands:
+  staff: {description: Mode staff, permission: staffplus.mode}
+  vanish: {description: Menghilang, permission: staffplus.vanish}
+  freeze: {description: Bekukan pemain, permission: staffplus.freeze}
+  invsee: {description: Lihat inventory, permission: staffplus.invsee}
+  sc: {description: Chat staff, permission: staffplus.chat}
+  punish: {description: Menu hukuman, permission: staffplus.punish}
+  ban: {permission: staffplus.ban}
+  tempban: {permission: staffplus.tempban}
+  unban: {permission: staffplus.unban}
+  mute: {permission: staffplus.mute}
+  tempmute: {permission: staffplus.tempmute}
+  unmute: {permission: staffplus.unmute}
+  kick: {permission: staffplus.kick}
+  warn: {permission: staffplus.warn}
+  history: {permission: staffplus.history}
+permissions:
+  staffplus.*:
+    default: op
+    children:
+      staffplus.mode: true
+      staffplus.vanish: true
+      staffplus.see: true
+      staffplus.freeze: true
+      staffplus.invsee: true
+      staffplus.invsee.edit: true
+      staffplus.chat: true
+      staffplus.punish: true
+      staffplus.ban: true
+      staffplus.tempban: true
+      staffplus.unban: true
+      staffplus.mute: true
+      staffplus.tempmute: true
+      staffplus.unmute: true
+      staffplus.kick: true
+      staffplus.warn: true
+      staffplus.history: true
+  staffplus.exempt:
+    description: Tidak bisa dihukum atau dibekukan oleh staff
+    default: op

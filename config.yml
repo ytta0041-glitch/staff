@@ -1,0 +1,9 @@
+# Pilihan di menu /punish. type: ban, mute, kick, warn. time: 30m, 12h, 7d, 2w, perm
+presets:
+  - {name: "Cheating", type: ban, time: 30d, icon: DIAMOND_SWORD}
+  - {name: "Cheating berulang", type: ban, time: perm, icon: BARRIER}
+  - {name: "Bug abuse", type: ban, time: 7d, icon: SPIDER_EYE}
+  - {name: "Toxic", type: mute, time: 1d, icon: PAPER}
+  - {name: "Spam", type: mute, time: 1h, icon: FEATHER}
+  - {name: "Peringatan", type: warn, time: perm, icon: BOOK}
+  - {name: "Kick", type: kick, time: perm, icon: LEATHER_BOOTS}
